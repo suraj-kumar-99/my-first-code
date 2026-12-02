@@ -1,0 +1,11 @@
+.inactive-table {
+  opacity: 50;
+  pointer-events: none;
+  background-color: #ddd;
+  color: #777;
+}
+.inactive-table {
+  opacity: 50;
+  background-color: #090909;
+  color: orange;
+}
